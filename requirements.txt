@@ -1,7 +1,7 @@
-pdfplumber
-python-docx
 fastapi
 uvicorn
-pydantic
+pdfplumber
 python-multipart
-
+selenium
+undetected-chromedriver
+beautifulsoup4

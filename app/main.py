@@ -3,6 +3,8 @@
 from fastapi import FastAPI, UploadFile, File
 import tempfile
 import os
+from fastapi.responses import FileResponse
+from fastapi.middleware.cors import CORSMiddleware
 
 from app.resume_loader import load_resume
 from app.section_splitter import split_sections
@@ -13,12 +15,18 @@ from app.bullet_bank import build_bullet_bank
 from app.answer_library import build_answer_library
 from app.proof_pack import build_proof_pack
 from app.normalizer import normalize_student_profile
-from app.normalizer import normalize_student_profile
 from app.fill_schema import fill_fixed_schema
 
 
 app = FastAPI(title="Student Artifact Pack Generator")
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5174", "http://localhost:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 @app.post("/artifact-pack")
 async def generate_artifact_pack(resume: UploadFile = File(...)):
@@ -53,6 +61,14 @@ async def generate_artifact_pack(resume: UploadFile = File(...)):
         })
         final_output["answer_library"] = artifact_pack["answer_library"]
         final_output["proof_pack"] = artifact_pack["proof_pack"]
+
+        import json
+        BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        OUTPUT_FILE = os.path.join(BASE_DIR, "student_profile.json")
+
+        with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+            json.dump(final_output, f, indent=4, ensure_ascii=False)
+        print(f"✅ resume.json written to: {OUTPUT_FILE}")
 
         return final_output
 

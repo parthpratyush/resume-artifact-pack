@@ -1,0 +1,94 @@
+{
+    "student_profile": {
+        "education": [
+            {
+                "institution": "Indian Institute of Technology (ISM) Dhanbad",
+                "end_year": 2028,
+                "degree": "Bachelor of Technology",
+                "field": "Environmental Engineering",
+                "gpa": "8.23/10.00orGPA:3.29/4",
+                "start_year": 2024
+            }
+        ],
+        "projects": [
+            {
+                "name": "CID-GraphRAG:CausalConversationalIntelligenceforContact-CenterAnalytics",
+                "highlights": [
+                    "Builtaproduction-scalecausalreasoningsystemexplainingescalations,churnacrossandmanyotherrelevantinformations",
+                    "across19K+real-worldsupportconversations.",
+                    "Developedintent-awareconversationalgraphswithsemantic+structuralretrievalforrobustmulti-turnevidencegrounding",
+                    "beyondstandardRAG.",
+                    "Enabledcounterfactual“what-if”reasoningusingNOTEARS-basedDAGsandXGBoostStructuralCausalModels.",
+                    "Maintained5.0/5.0medianscoresacrosscausal,evidential,andlogicalmetricsundermulti-turnevaluation,outperformingprior",
+                    "graph-basedRAGapproaches.",
+                    "Designedacost-efficient,scalablearchitectureviaclassifier-propagatedintentlabeling,deterministicgraphs,anddecoupled"
+                ]
+            },
+            {
+                "name": "retrieval",
+                "highlights": []
+            },
+            {
+                "name": "Exo-huuh!",
+                "highlights": [
+                    "BuiltAIsystemforclassifyingexoplanetcandidatesusingNASA’sKepler,K2,andTESSdatasets.",
+                    "ImprovedBinaryAccuracyto91.07%."
+                ]
+            },
+            {
+                "name": "Engineeredphysics-basedfeaturesandimplementedasemi-supervisedTeacher",
+                "highlights": [
+                    "Developedawebinterfaceforreal-timeanalysisandvisualizationofconfidencemetrics."
+                ]
+            }
+        ],
+        "skills": {
+            "languages": [
+                "Python",
+                "C++",
+                "C",
+                "Go"
+            ],
+            "frameworks": [
+                "Flask"
+            ],
+            "tools": [
+                "Git",
+                "Docker"
+            ]
+        },
+        "constraints": {
+            "locations_allowed": [],
+            "visa_status": null,
+            "earliest_start_date": null,
+            "employment_types": []
+        }
+    },
+    "bullet_bank": {
+        "CID-GraphRAG:CausalConversationalIntelligenceforContact-CenterAnalytics": [
+            "Builtaproduction-scalecausalreasoningsystemexplainingescalations,churnacrossandmanyotherrelevantinformations",
+            "across19K+real-worldsupportconversations.",
+            "Developedintent-awareconversationalgraphswithsemantic+structuralretrievalforrobustmulti-turnevidencegrounding",
+            "beyondstandardRAG.",
+            "Enabledcounterfactual“what-if”reasoningusingNOTEARS-basedDAGsandXGBoostStructuralCausalModels.",
+            "Maintained5.0/5.0medianscoresacrosscausal,evidential,andlogicalmetricsundermulti-turnevaluation,outperformingprior",
+            "graph-basedRAGapproaches.",
+            "Designedacost-efficient,scalablearchitectureviaclassifier-propagatedintentlabeling,deterministicgraphs,anddecoupled"
+        ],
+        "retrieval": [],
+        "Exo-huuh!": [
+            "BuiltAIsystemforclassifyingexoplanetcandidatesusingNASA’sKepler,K2,andTESSdatasets.",
+            "ImprovedBinaryAccuracyto91.07%."
+        ],
+        "Engineeredphysics-basedfeaturesandimplementedasemi-supervisedTeacher": [
+            "Developedawebinterfaceforreal-timeanalysisandvisualizationofconfidencemetrics."
+        ]
+    },
+    "answer_library": {
+        "work_authorization": null,
+        "availability": null,
+        "relocation": null,
+        "salary_expectations": null
+    },
+    "proof_pack": []
+}
