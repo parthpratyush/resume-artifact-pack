@@ -1,0 +1,7 @@
+pdfplumber
+python-docx
+fastapi
+uvicorn
+pydantic
+python-multipart
+

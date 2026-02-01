@@ -1,0 +1,10 @@
+EDUCATION
+XYZ University
+B.Tech Computer Science
+
+PROJECTS
+Fruit Ninja Web Game
+Built a browser-based game using JavaScript and Canvas
+
+SKILLS
+Python, JavaScript, Git
