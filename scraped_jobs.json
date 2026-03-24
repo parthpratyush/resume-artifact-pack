@@ -1577,5 +1577,375 @@
             "go"
         ],
         "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4353854509&keywords=Machine%20Learning%20Engineer&start=100"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning EngineerMachine Learning Engineer with verification",
+        "company": "Apple",
+        "matched_skills": [
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4359245286&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning Engineer (Freelancer)Machine Learning Engineer (Freelancer)",
+        "company": "Soul AI",
+        "matched_skills": [
+            "python",
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4364228483&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Computer Vision Scientist-AI LabsComputer Vision Scientist-AI Labs with verification",
+        "company": "Adani Enterprises Limited",
+        "matched_skills": [
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4354657402&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning Engineer - AI Data TrainerMachine Learning Engineer - AI Data Trainer",
+        "company": "Alignerr",
+        "matched_skills": [
+            "c"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4366105248&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning EngineerMachine Learning Engineer with verification",
+        "company": "UiPath",
+        "matched_skills": [
+            "python",
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4329196415&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning EngineerMachine Learning Engineer",
+        "company": "BIG Language Solutions",
+        "matched_skills": [
+            "python",
+            "c"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4360101029&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "AI/ML Engineer InternAI/ML Engineer Intern with verification",
+        "company": "CrashPlan",
+        "matched_skills": [
+            "python",
+            "c",
+            "go",
+            "git"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4365178236&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning Software EngineerMachine Learning Software Engineer with verification",
+        "company": "Apple",
+        "matched_skills": [
+            "python",
+            "c",
+            "git"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4359245299&keywords=Machine%20Learning%20Engineer&start=25"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Computer Vision Scientist-AI LabsComputer Vision Scientist-AI Labs with verification",
+        "company": "Adani Enterprises Limited",
+        "matched_skills": [
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4358322604&keywords=Machine%20Learning%20Engineer&start=25"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning EngineerMachine Learning Engineer",
+        "company": "Uplers",
+        "matched_skills": [
+            "python",
+            "c",
+            "go",
+            "docker"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4364910378&keywords=Machine%20Learning%20Engineer&start=25"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Computer Vision Engineer (Freelancer)Computer Vision Engineer (Freelancer)",
+        "company": "Soul AI",
+        "matched_skills": [
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4364268700&keywords=Machine%20Learning%20Engineer&start=25"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning EngineerMachine Learning Engineer with verification",
+        "company": "Apple",
+        "matched_skills": [
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4359245286&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "AI/ ML EngineerAI/ ML Engineer with verification",
+        "company": "Oracle",
+        "matched_skills": [
+            "python",
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4351215351&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning Engineer (Freelancer)Machine Learning Engineer (Freelancer)",
+        "company": "Soul AI",
+        "matched_skills": [
+            "python",
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4364228483&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Computer Vision Scientist-AI LabsComputer Vision Scientist-AI Labs with verification",
+        "company": "Adani Enterprises Limited",
+        "matched_skills": [
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4354657402&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning Engineer - AI Data TrainerMachine Learning Engineer - AI Data Trainer",
+        "company": "Alignerr",
+        "matched_skills": [
+            "c"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4366105248&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning EngineerMachine Learning Engineer with verification",
+        "company": "UiPath",
+        "matched_skills": [
+            "python",
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4329196415&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning EngineerMachine Learning Engineer",
+        "company": "BIG Language Solutions",
+        "matched_skills": [
+            "python",
+            "c"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4360101029&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning Software EngineerMachine Learning Software Engineer with verification",
+        "company": "Apple",
+        "matched_skills": [
+            "python",
+            "c",
+            "git"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4359245299&keywords=Machine%20Learning%20Engineer&start=25"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Computer Vision Scientist-AI LabsComputer Vision Scientist-AI Labs with verification",
+        "company": "Adani Enterprises Limited",
+        "matched_skills": [
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4358322604&keywords=Machine%20Learning%20Engineer&start=25"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning EngineerMachine Learning Engineer",
+        "company": "Uplers",
+        "matched_skills": [
+            "python",
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4362373437&keywords=Machine%20Learning%20Engineer&start=25"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning Engineer - AI Data TrainerMachine Learning Engineer - AI Data Trainer",
+        "company": "Alignerr",
+        "matched_skills": [
+            "c"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4365799374&keywords=Machine%20Learning%20Engineer&start=25"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "AI/ML EngineerAI/ML Engineer with verification",
+        "company": "EXL",
+        "matched_skills": [
+            "python",
+            "c"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4342106788&keywords=Machine%20Learning%20Engineer&start=25"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "AI EngineerAI Engineer with verification",
+        "company": "IBM",
+        "matched_skills": [
+            "python",
+            "c++",
+            "c",
+            "go",
+            "git",
+            "docker"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4353963479&keywords=Machine%20Learning%20Engineer&start=25"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning EngineerMachine Learning Engineer",
+        "company": "Aikon Labs Private Limited",
+        "matched_skills": [
+            "python",
+            "c",
+            "go",
+            "flask",
+            "docker"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4306118479&keywords=Machine%20Learning%20Engineer&start=25"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning EngineerMachine Learning Engineer with verification",
+        "company": "Apple",
+        "matched_skills": [
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4359245286&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "AI/ ML EngineerAI/ ML Engineer with verification",
+        "company": "Oracle",
+        "matched_skills": [
+            "python",
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4351215351&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning Engineer (Freelancer)Machine Learning Engineer (Freelancer)",
+        "company": "Soul AI",
+        "matched_skills": [
+            "python",
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4364228483&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Computer Vision Scientist-AI LabsComputer Vision Scientist-AI Labs with verification",
+        "company": "Adani Enterprises Limited",
+        "matched_skills": [
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4354657402&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning Engineer - AI Data TrainerMachine Learning Engineer - AI Data Trainer",
+        "company": "Alignerr",
+        "matched_skills": [
+            "c"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4366105248&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning EngineerMachine Learning Engineer with verification",
+        "company": "UiPath",
+        "matched_skills": [
+            "python",
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4329196415&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning EngineerMachine Learning Engineer",
+        "company": "BIG Language Solutions",
+        "matched_skills": [
+            "python",
+            "c"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4360101029&keywords=Machine%20Learning%20Engineer"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning Software EngineerMachine Learning Software Engineer with verification",
+        "company": "Apple",
+        "matched_skills": [
+            "python",
+            "c",
+            "git"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4359245299&keywords=Machine%20Learning%20Engineer&start=25"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Computer Vision Scientist-AI LabsComputer Vision Scientist-AI Labs with verification",
+        "company": "Adani Enterprises Limited",
+        "matched_skills": [
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4358322604&keywords=Machine%20Learning%20Engineer&start=25"
+    },
+    {
+        "search_query": "Machine Learning Engineer",
+        "title": "Machine Learning EngineerMachine Learning Engineer",
+        "company": "Uplers",
+        "matched_skills": [
+            "python",
+            "c",
+            "go"
+        ],
+        "apply_link": "https://www.linkedin.com/jobs/search/?currentJobId=4362343553&keywords=Machine%20Learning%20Engineer&start=25"
     }
 ]

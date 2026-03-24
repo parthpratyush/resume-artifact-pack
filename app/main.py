@@ -6,6 +6,7 @@ import os
 from fastapi.responses import FileResponse
 from fastapi.middleware.cors import CORSMiddleware
 
+# ✅ EXISTING IMPORTS
 from app.resume_loader import load_resume
 from app.section_splitter import split_sections
 from app.project_extractor import extract_projects
@@ -16,6 +17,9 @@ from app.answer_library import build_answer_library
 from app.proof_pack import build_proof_pack
 from app.normalizer import normalize_student_profile
 from app.fill_schema import fill_fixed_schema
+
+# 🔥 NEW IMPORT (ADD THIS)
+from app.agent import run_agent_api
 
 
 app = FastAPI(title="Student Artifact Pack Generator")
@@ -28,16 +32,17 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+# =========================
+# ✅ EXISTING ENDPOINT
+# =========================
 @app.post("/artifact-pack")
 async def generate_artifact_pack(resume: UploadFile = File(...)):
-    # Save uploaded file temporarily
     suffix = os.path.splitext(resume.filename)[1]
     with tempfile.NamedTemporaryFile(delete=False, suffix=suffix) as tmp:
         tmp.write(await resume.read())
         temp_path = tmp.name
 
     try:
-        # Core pipeline (your existing logic)
         text = load_resume(temp_path)
         sections = split_sections(text)
         projects_raw = extract_projects(sections["projects"])
@@ -68,12 +73,21 @@ async def generate_artifact_pack(resume: UploadFile = File(...)):
 
         with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
             json.dump(final_output, f, indent=4, ensure_ascii=False)
-        print(f"✅ resume.json written to: {OUTPUT_FILE}")
+
+        print(f"✅ student_profile.json written to: {OUTPUT_FILE}")
 
         return final_output
 
-
-        
-
     finally:
         os.remove(temp_path)
+
+
+# =========================
+# 🔥 NEW AGENT ENDPOINT
+# =========================
+@app.get("/run-agent")
+def run_agent():
+    """
+    Runs the autonomous job agent and returns structured output
+    """
+    return run_agent_api()
